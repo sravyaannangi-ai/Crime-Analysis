@@ -1,0 +1,6 @@
+
+PYTHON 3.10
+
+data set downloaded
+cleaned to limited features using prepare_dataset.py
+

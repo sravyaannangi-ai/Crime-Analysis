@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Model Training</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#f4f6f9;
+}
+
+.card{
+border-radius:12px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+
+<div class="container-fluid">
+
+<span class="navbar-brand">
+Crime Analysis Admin Dashboard
+</span>
+
+<a href="/dashboard" class="btn btn-warning">
+Dashboard
+</a>
+
+</div>
+
+</nav>
+
+<div class="container mt-5">
+
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<div class="card shadow-lg">
+
+<div class="card-header bg-primary text-white text-center">
+
+<h4>Train Crime Prediction Model</h4>
+
+</div>
+
+<div class="card-body text-center">
+
+<p class="text-muted">
+
+Upload a dataset to retrain the machine learning model.
+
+</p>
+
+<form method="POST" enctype="multipart/form-data">
+
+<div class="mb-3">
+
+<input type="file" name="dataset" class="form-control" required>
+
+</div>
+
+<button class="btn btn-success btn-lg">
+
+Start Training
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

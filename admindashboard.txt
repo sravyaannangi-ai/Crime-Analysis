@@ -1,0 +1,17 @@
+Admin Dashboard
+│
+├── Model Accuracy
+│
+├── Crime Trend Analysis
+│     ├── By Crime Type
+│     ├── By State
+│     └── By District
+│
+├── Crime Hotspots
+│     ├── Top States
+│     └── Top Districts
+│
+├── Crime Breakdown
+│     └── Show crime types for selected state/district
+│
+└── Future Crime Prediction
